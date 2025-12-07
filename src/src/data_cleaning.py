@@ -1,6 +1,8 @@
 # This will clean the raw data by removing null values and duplicates
-def loadh(file_path):
-    import pandas as pd #imports pandas library
+import pandas as pd #imports pandas library
+def load(file_path):
+    return pd.read_csv(file_path)
+    
 
     # Load the data from the specified file path
     data = pd.read_csv(file_path)
